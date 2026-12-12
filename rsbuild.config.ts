@@ -7,7 +7,7 @@ import { pluginTypeCheck } from '@rsbuild/plugin-type-check';
 export default defineConfig({
   plugins: [pluginReact({ reactCompiler: true }), pluginTailwindcss(), pluginTypeCheck()],
   html: {
-    template: './index.html',
+    template: './src/index.html',
   },
   output: {
     polyfill: 'usage',
